@@ -3,6 +3,8 @@ import json
 import sys
 import os
 
+import utils.transport
+import utils.session
 # Top 10 highest priority backend issues for Delego
 ISSUES = [
     {
